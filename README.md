@@ -7,7 +7,7 @@ I'm a software engineer in Canada, currently building full-stack and AI features
 **What I'm working on**
 
 - [**Amr's PDF Editor**](https://github.com/amrbGitHub/amrs-pdf-editor): a private, offline PDF editor written in Rust
-- [**DoDiligence**](https://github.com/amrbGitHub/dodiligence): checks whether the case citations in a legal memo are real
+- [**ScholarED**](Private Repo): AI-Powered Early Student Intervention Platform based in the MENA region
 - [**Espalier for Windows**](https://github.com/amrbGitHub/espalier): a Windows port of a Mac Git client, in Rust (work in progress)
 
 **Mostly using** TypeScript, React, Python, C#, Rust and PostgreSQL
